@@ -1,0 +1,8 @@
+build/
+build-pc/
+dist/
+*.elf
+*.rpx
+*.wuhb
+samples/
+icons/
